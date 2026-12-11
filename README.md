@@ -1,3 +1,13 @@
+> **Retired.** Draft Day is now the draft mode of
+> [fantasy-hub](https://web-production-49d1e7bc.up.railway.app/draft), and
+> [alesvoy.github.io/draft-day](https://alesvoy.github.io/draft-day/) and its
+> `/study/` page redirect there. `data/` and `build/` were ported to the
+> (private) fantasy-hub repo: the value engine and its golden tests, the
+> FantasyPros pulls, the cheat sheet, and the 2026 player case files and
+> draft-guide leans. This repo is kept as history, including
+> `draft-assistant.html` and `cheatsheet.pdf`; everything below describes the
+> old tool.
+
 # Fantasy Draft Day Tool
 
 An offline draft assistant for an **in-person** draft. The hard analysis is done
